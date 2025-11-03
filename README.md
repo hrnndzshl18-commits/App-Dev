@@ -5,11 +5,4 @@ My first repository
  1. Run
  2. Golden
  3. One Thousound and ONe Nights
-
-
-    
-  **Series**
-    1.All of us are Dead
-    2. Alice in Borederland
-    3. Squid Games
-    
+ 4. Inside Out
